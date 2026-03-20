@@ -1,0 +1,129 @@
+{"timestamp":"2026-03-19T11:04:22.191216Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-19T11:04:22.196046Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/api.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-19T11:04:22.467886Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/api.py","lineno":3,"logger":"py.warnings"}
+{"timestamp":"2026-03-19T11:04:22.569020Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:22.571279Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:22.573695Z","level":"info","event":"Current task name:consume_from_kafka_and_store_to_s3","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:22.575821Z","level":"info","event":"Dag name:s3_kafka_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:23.063092Z","level":"info","event":"Expecting to consume ~5000 messages from topic 'student-performance-data'...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:23.092713Z","level":"info","event":"Starting to consume messages from topic 'student-performance-data'...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.637253Z","level":"info","event":"Consumed 100 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.638912Z","level":"info","event":"Consumed 200 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.641262Z","level":"info","event":"Consumed 300 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.642645Z","level":"info","event":"Consumed 400 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.643400Z","level":"info","event":"Consumed 500 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.644847Z","level":"info","event":"Consumed 600 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.645980Z","level":"info","event":"Consumed 700 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.648503Z","level":"info","event":"Consumed 800 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.649465Z","level":"info","event":"Consumed 900 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.651015Z","level":"info","event":"Consumed 1000 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.651813Z","level":"info","event":"Consumed 1100 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.653335Z","level":"info","event":"Consumed 1200 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.654175Z","level":"info","event":"Consumed 1300 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.654857Z","level":"info","event":"Consumed 1400 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.655606Z","level":"info","event":"Consumed 1500 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.656231Z","level":"info","event":"Consumed 1600 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.656957Z","level":"info","event":"Consumed 1700 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.657775Z","level":"info","event":"Consumed 1800 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.658698Z","level":"info","event":"Consumed 1900 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.660534Z","level":"info","event":"Consumed 2000 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.666452Z","level":"info","event":"Consumed 2100 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.667072Z","level":"info","event":"Consumed 2200 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.667924Z","level":"info","event":"Consumed 2300 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.668420Z","level":"info","event":"Consumed 2400 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.668829Z","level":"info","event":"Consumed 2500 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.669239Z","level":"info","event":"Consumed 2600 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.669886Z","level":"info","event":"Consumed 2700 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.670449Z","level":"info","event":"Consumed 2800 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.671019Z","level":"info","event":"Consumed 2900 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.671699Z","level":"info","event":"Consumed 3000 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.672630Z","level":"info","event":"Consumed 3100 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.674341Z","level":"info","event":"Consumed 3200 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.675584Z","level":"info","event":"Consumed 3300 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.677051Z","level":"info","event":"Consumed 3400 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.678467Z","level":"info","event":"Consumed 3500 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.679708Z","level":"info","event":"Consumed 3600 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.681078Z","level":"info","event":"Consumed 3700 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.682211Z","level":"info","event":"Consumed 3800 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.683579Z","level":"info","event":"Consumed 3900 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.685646Z","level":"info","event":"Consumed 4000 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.686917Z","level":"info","event":"Consumed 4100 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.687566Z","level":"info","event":"Consumed 4200 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.688309Z","level":"info","event":"Consumed 4300 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.688813Z","level":"info","event":"Consumed 4400 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.689407Z","level":"info","event":"Consumed 4500 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.690200Z","level":"info","event":"Consumed 4600 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.690978Z","level":"info","event":"Consumed 4700 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.691737Z","level":"info","event":"Consumed 4800 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.692504Z","level":"info","event":"Consumed 4900 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.693231Z","level":"info","event":"Consumed 5000 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.694038Z","level":"info","event":"Consumed 5100 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.695003Z","level":"info","event":"Consumed 5200 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.695774Z","level":"info","event":"Consumed 5300 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.696600Z","level":"info","event":"Consumed 5400 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.697341Z","level":"info","event":"Consumed 5500 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.698132Z","level":"info","event":"Consumed 5600 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.699317Z","level":"info","event":"Consumed 5700 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.700734Z","level":"info","event":"Consumed 5800 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.703229Z","level":"info","event":"Consumed 5900 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.704361Z","level":"info","event":"Consumed 6000 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.705806Z","level":"info","event":"Consumed 6100 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.708356Z","level":"info","event":"Consumed 6200 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.710034Z","level":"info","event":"Consumed 6300 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.710874Z","level":"info","event":"Consumed 6400 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.711756Z","level":"info","event":"Consumed 6500 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.712655Z","level":"info","event":"Consumed 6600 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.713917Z","level":"info","event":"Consumed 6700 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.714923Z","level":"info","event":"Consumed 6800 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.715805Z","level":"info","event":"Consumed 6900 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.717013Z","level":"info","event":"Consumed 7000 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.717854Z","level":"info","event":"Consumed 7100 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.720245Z","level":"info","event":"Consumed 7200 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.721804Z","level":"info","event":"Consumed 7300 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.723771Z","level":"info","event":"Consumed 7400 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.727208Z","level":"info","event":"Consumed 7500 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.728767Z","level":"info","event":"Consumed 7600 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.730860Z","level":"info","event":"Consumed 7700 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.732095Z","level":"info","event":"Consumed 7800 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.733113Z","level":"info","event":"Consumed 7900 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.734038Z","level":"info","event":"Consumed 8000 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.734960Z","level":"info","event":"Consumed 8100 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.735859Z","level":"info","event":"Consumed 8200 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.736549Z","level":"info","event":"Consumed 8300 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.737871Z","level":"info","event":"Consumed 8400 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.739152Z","level":"info","event":"Consumed 8500 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.740451Z","level":"info","event":"Consumed 8600 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.742833Z","level":"info","event":"Consumed 8700 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.746136Z","level":"info","event":"Consumed 8800 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.749276Z","level":"info","event":"Consumed 8900 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.751543Z","level":"info","event":"Consumed 9000 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.752344Z","level":"info","event":"Consumed 9100 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.753398Z","level":"info","event":"Consumed 9200 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.754284Z","level":"info","event":"Consumed 9300 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.755128Z","level":"info","event":"Consumed 9400 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.756318Z","level":"info","event":"Consumed 9500 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.758002Z","level":"info","event":"Consumed 9600 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.760680Z","level":"info","event":"Consumed 9700 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.764443Z","level":"info","event":"Consumed 9800 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.768533Z","level":"info","event":"Consumed 9900 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:32.769652Z","level":"info","event":"Consumed 10000 messages...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:38.778026Z","level":"info","event":"Timeout reached after 15.688869 seconds","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:38.789553Z","level":"info","event":"Total messages consumed: 10000","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:39.018838Z","level":"info","event":"AWS Connection (conn_id='aws_default', conn_type='aws') credentials retrieved from login and password.","logger":"airflow.providers.amazon.aws.utils.connection_wrapper.AwsConnectionWrapper","filename":"connection_wrapper.py","lineno":331}
+{"timestamp":"2026-03-19T11:04:55.458451Z","level":"info","event":"Successfully stored processed data to S3: s3://source-etl-file-ak45/processed/student_performance_processed_20260319_110438.csv","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.459211Z","level":"info","event":"Processed DataFrame shape: (10000, 16)","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.511659Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.512959Z","level":"info","event":"First 5 rows:","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.513492Z","level":"info","event":"   Age  Class  ... Attendance_Percentage Extracurricular_Activities","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.514068Z","level":"info","event":"0   15     12  ...                    65                         No","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.514586Z","level":"info","event":"1   19      9  ...                    58                        Yes","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.515324Z","level":"info","event":"2   14     12  ...                    64                        Yes","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.516232Z","level":"info","event":"3   18      9  ...                    68                         No","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.516737Z","level":"info","event":"4   14     10  ...                    80                         No","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.517364Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.518061Z","level":"info","event":"[5 rows x 16 columns]","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.568937Z","level":"info","event":"Done. Returned value was: {'messages_consumed': 10000, 'output_location': 's3://source-etl-file-ak45/processed/student_performance_processed_20260319_110438.csv', 'records_processed': 10000}","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":217}
+{"timestamp":"2026-03-19T11:04:55.569466Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019d05c4-462e-7b28-bec8-519c857924df'), task_id='consume_from_kafka_and_store_to_s3', dag_id='s3_kafka_pipeline', run_id='scheduled__2026-03-19T00:00:00+00:00', try_number=1, dag_version_id=UUID('019d02ab-ea6a-70f6-b223-9b1ae845d38d'), map_index=-1, hostname='ce5283e8ec81', context_carrier={}, task=<Task(PythonOperator): consume_from_kafka_and_store_to_s3>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=1, start_date=datetime.datetime(2026, 3, 19, 11, 4, 21, 994667, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None)","logger":"task","filename":"task_runner.py","lineno":1370}
+{"timestamp":"2026-03-19T11:04:55.609699Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.615549Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:55.616602Z","level":"info","event":"Task operator:<Task(PythonOperator): consume_from_kafka_and_store_to_s3>","logger":"task.stdout"}

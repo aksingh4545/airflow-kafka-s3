@@ -1,0 +1,17 @@
+{"timestamp":"2026-03-19T15:48:12.986249Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-19T15:48:12.988914Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/api.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-19T15:48:13.510333Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/api.py","lineno":4,"logger":"py.warnings"}
+{"timestamp":"2026-03-19T15:48:13.552093Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-19T15:48:13.552583Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-19T15:48:13.552892Z","level":"info","event":"Current task name:fetch_csv_from_s3","logger":"task.stdout"}
+{"timestamp":"2026-03-19T15:48:13.553133Z","level":"info","event":"Dag name:s3_kafka_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-03-19T15:48:13.564963Z","level":"info","event":"AWS Connection (conn_id='aws_default', conn_type='aws') credentials retrieved from login and password.","logger":"airflow.providers.amazon.aws.utils.connection_wrapper.AwsConnectionWrapper","filename":"connection_wrapper.py","lineno":331}
+{"timestamp":"2026-03-19T15:48:15.905471Z","level":"info","event":"CSV loaded successfully!","logger":"task.stdout"}
+{"timestamp":"2026-03-19T15:48:15.906175Z","level":"info","event":"Number of rows: 100","logger":"task.stdout"}
+{"timestamp":"2026-03-19T15:48:15.906830Z","level":"info","event":"Number of columns: 8","logger":"task.stdout"}
+{"timestamp":"2026-03-19T15:48:20.710767Z","level":"info","event":"Stored intermediate file at s3://source-etl-file-ak45/temp/intermediate_20260319_154813.csv","logger":"task.stdout"}
+{"timestamp":"2026-03-19T15:48:20.755167Z","level":"info","event":"Done. Returned value was: {'records': 100, 'bucket': 'source-etl-file-ak45'}","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":217}
+{"timestamp":"2026-03-19T15:48:20.755891Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019d06c8-6e59-7fee-9012-57dae1e53ba3'), task_id='fetch_csv_from_s3', dag_id='s3_kafka_pipeline', run_id='manual__2026-03-19T15:48:09+00:00', try_number=1, dag_version_id=UUID('019d06b8-025e-7c52-9c3b-f9a9fdde5aaa'), map_index=-1, hostname='ce5283e8ec81', context_carrier={}, task=<Task(PythonOperator): fetch_csv_from_s3>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=1, start_date=datetime.datetime(2026, 3, 19, 15, 48, 12, 921486, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None)","logger":"task","filename":"task_runner.py","lineno":1370}
+{"timestamp":"2026-03-19T15:48:20.780176Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-19T15:48:20.780632Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-19T15:48:20.781135Z","level":"info","event":"Task operator:<Task(PythonOperator): fetch_csv_from_s3>","logger":"task.stdout"}

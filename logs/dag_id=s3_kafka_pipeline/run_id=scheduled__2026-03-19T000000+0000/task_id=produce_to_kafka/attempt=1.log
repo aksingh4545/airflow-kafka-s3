@@ -1,0 +1,64 @@
+{"timestamp":"2026-03-19T11:04:16.428603Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-19T11:04:16.437649Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/api.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-19T11:04:16.771637Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/api.py","lineno":3,"logger":"py.warnings"}
+{"timestamp":"2026-03-19T11:04:16.838807Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:16.846481Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:16.847787Z","level":"info","event":"Current task name:produce_to_kafka","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:16.848748Z","level":"info","event":"Dag name:s3_kafka_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:17.814689Z","level":"info","event":"Pulled 5000 records from XCom","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.469266Z","level":"info","event":"Sent 100 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.491815Z","level":"info","event":"Sent 200 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.509519Z","level":"info","event":"Sent 300 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.516578Z","level":"info","event":"Sent 400 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.523282Z","level":"info","event":"Sent 500 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.529531Z","level":"info","event":"Sent 600 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.538396Z","level":"info","event":"Sent 700 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.543101Z","level":"info","event":"Sent 800 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.553644Z","level":"info","event":"Sent 900 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.564558Z","level":"info","event":"Sent 1000 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.575785Z","level":"info","event":"Sent 1100 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.586035Z","level":"info","event":"Sent 1200 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.593423Z","level":"info","event":"Sent 1300 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.597164Z","level":"info","event":"Sent 1400 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.607030Z","level":"info","event":"Sent 1500 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.615803Z","level":"info","event":"Sent 1600 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.625042Z","level":"info","event":"Sent 1700 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.637339Z","level":"info","event":"Sent 1800 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.645805Z","level":"info","event":"Sent 1900 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.656084Z","level":"info","event":"Sent 2000 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.665016Z","level":"info","event":"Sent 2100 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.673853Z","level":"info","event":"Sent 2200 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.686519Z","level":"info","event":"Sent 2300 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.694883Z","level":"info","event":"Sent 2400 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.705671Z","level":"info","event":"Sent 2500 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.715836Z","level":"info","event":"Sent 2600 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.723346Z","level":"info","event":"Sent 2700 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.729548Z","level":"info","event":"Sent 2800 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.734862Z","level":"info","event":"Sent 2900 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.741324Z","level":"info","event":"Sent 3000 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.746522Z","level":"info","event":"Sent 3100 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.753191Z","level":"info","event":"Sent 3200 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.757750Z","level":"info","event":"Sent 3300 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.764911Z","level":"info","event":"Sent 3400 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.770541Z","level":"info","event":"Sent 3500 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.776595Z","level":"info","event":"Sent 3600 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.781773Z","level":"info","event":"Sent 3700 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.787831Z","level":"info","event":"Sent 3800 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.793312Z","level":"info","event":"Sent 3900 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.799615Z","level":"info","event":"Sent 4000 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.805036Z","level":"info","event":"Sent 4100 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.811017Z","level":"info","event":"Sent 4200 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.816988Z","level":"info","event":"Sent 4300 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.826744Z","level":"info","event":"Sent 4400 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.835994Z","level":"info","event":"Sent 4500 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.844964Z","level":"info","event":"Sent 4600 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.851005Z","level":"info","event":"Sent 4700 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.857202Z","level":"info","event":"Sent 4800 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:20.863744Z","level":"info","event":"Sent 4900 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:21.091254Z","level":"info","event":"Sent 5000 messages to Kafka...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:21.092151Z","level":"info","event":"Successfully produced 5000 messages to Kafka topic 'student-performance-data'","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:21.181194Z","level":"info","event":"Done. Returned value was: {'messages_sent': 5000, 'topic': 'student-performance-data'}","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":217}
+{"timestamp":"2026-03-19T11:04:21.182000Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019d05c4-462d-7ad1-ba37-245b7042b6f0'), task_id='produce_to_kafka', dag_id='s3_kafka_pipeline', run_id='scheduled__2026-03-19T00:00:00+00:00', try_number=1, dag_version_id=UUID('019d02ab-ea6a-70f6-b223-9b1ae845d38d'), map_index=-1, hostname='ce5283e8ec81', context_carrier={}, task=<Task(PythonOperator): produce_to_kafka>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=1, start_date=datetime.datetime(2026, 3, 19, 11, 4, 16, 186506, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None)","logger":"task","filename":"task_runner.py","lineno":1370}
+{"timestamp":"2026-03-19T11:04:21.262299Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:21.264193Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:21.266012Z","level":"info","event":"Task operator:<Task(PythonOperator): produce_to_kafka>","logger":"task.stdout"}

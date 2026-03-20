@@ -1,0 +1,24 @@
+{"timestamp":"2026-03-19T11:04:22.190963Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-19T11:04:22.193974Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/api.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-19T11:04:22.468234Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/api.py","lineno":3,"logger":"py.warnings"}
+{"timestamp":"2026-03-19T11:04:22.560155Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:22.561885Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:22.563972Z","level":"info","event":"Current task name:consume_from_kafka_and_store_to_s3","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:22.565872Z","level":"info","event":"Dag name:s3_kafka_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:23.022547Z","level":"info","event":"Expecting to consume ~5000 messages from topic 'student-performance-data'...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:23.049209Z","level":"info","event":"Starting to consume messages from topic 'student-performance-data'...","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:38.070547Z","level":"info","event":"Timeout reached after 15.021287 seconds","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:38.108479Z","level":"info","event":"Total messages consumed: 0","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:38.239392Z","level":"info","event":"AWS Connection (conn_id='aws_default', conn_type='aws') credentials retrieved from login and password.","logger":"airflow.providers.amazon.aws.utils.connection_wrapper.AwsConnectionWrapper","filename":"connection_wrapper.py","lineno":331}
+{"timestamp":"2026-03-19T11:04:48.906011Z","level":"info","event":"Successfully stored processed data to S3: s3://source-etl-file-ak45/processed/student_performance_processed_20260319_110438.csv","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:48.906791Z","level":"info","event":"Processed DataFrame shape: (0, 0)","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:48.914582Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:48.915308Z","level":"info","event":"First 5 rows:","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:48.916270Z","level":"info","event":"Empty DataFrame","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:48.916847Z","level":"info","event":"Columns: []","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:48.917725Z","level":"info","event":"Index: []","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:48.954281Z","level":"info","event":"Done. Returned value was: {'messages_consumed': 0, 'output_location': 's3://source-etl-file-ak45/processed/student_performance_processed_20260319_110438.csv', 'records_processed': 0}","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":217}
+{"timestamp":"2026-03-19T11:04:48.954764Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019d05c4-41dd-7a52-85fd-f8e53927eee8'), task_id='consume_from_kafka_and_store_to_s3', dag_id='s3_kafka_pipeline', run_id='manual__2026-03-19T11:03:50+00:00', try_number=1, dag_version_id=UUID('019d02ab-ea6a-70f6-b223-9b1ae845d38d'), map_index=-1, hostname='ce5283e8ec81', context_carrier={}, task=<Task(PythonOperator): consume_from_kafka_and_store_to_s3>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=1, start_date=datetime.datetime(2026, 3, 19, 11, 4, 21, 995651, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None)","logger":"task","filename":"task_runner.py","lineno":1370}
+{"timestamp":"2026-03-19T11:04:49.002581Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:49.003308Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-19T11:04:49.003966Z","level":"info","event":"Task operator:<Task(PythonOperator): consume_from_kafka_and_store_to_s3>","logger":"task.stdout"}
